@@ -1,105 +1,131 @@
-# 👨‍💻 Muhammad Umair Aslam
+# 👋 Hey, I'm Umair Aslam!
 
-\<h3 align="center">   Full-Stack Developer | AI & Emerging Technologies Enthusiast \</h3>
+### 💻 Full-Stack Developer | AI & Emerging Technologies | Software Engineer
 
-\<p align="center">   \<img src="[https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Full-Stack+Developer;Building+Scalable+Web+Applications;Exploring+AI+%26+Generative+AI;Turning+Ideas+Into+Digital+Solutions](https://readme-typing-svg.herokuapp.com?font=Fira+Code\&size=22\&pause=1000\&color=36BCF7\&center=true\&vCenter=true\&width=650\&lines=Full-Stack+Developer;Building+Scalable+Web+Applications;Exploring+AI+%26+Generative+AI;Turning+Ideas+Into+Digital+Solutions)" alt="Typing SVG" /> \</p>
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Full-Stack+Developer;Building+Modern+Web+Applications;Exploring+Artificial+Intelligence;Turning+Ideas+Into+Reality" alt="Typing SVG" />
+</p>
 
-\<p align="center">   \<a href="[https://github.com/YOUR-USERNAME](https://github.com/YOUR-USERNAME)">     \<img src="[https://img.shields.io/badge/GitHub-Profile-black?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Profile-black?style=for-the-badge\&logo=github)" />   \</a>   \<a href="[https://linkedin.com/in/umair-aslam-862b55141/](https://linkedin.com/in/umair-aslam-862b55141/)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge\&logo=linkedin)" />   \</a> \</p>
+<p align="center">
+  <a href="https://github.com/ammyyou112">
+    <img src="https://img.shields.io/badge/GitHub-ammyyou112-black?style=for-the-badge&logo=github" />
+  </a>
+  <a href="https://linkedin.com/in/umair-aslam-862b55141/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
+  </a>
+</p>
 
 ---
 
 ## 🚀 About Me
 
-Hello! I'm **Umair Aslam**, a Full-Stack Developer with 5–9 years of experience in web development, software engineering, and modern digital solutions.
+I'm **Umair Aslam**, a Full-Stack Developer passionate about building modern, scalable, and high-performance digital solutions.
 
-I enjoy building scalable web applications, developing efficient backend systems, creating responsive user interfaces, and exploring emerging technologies.
+I enjoy working across frontend and backend technologies, developing web applications, integrating APIs, and exploring emerging technologies.
 
-I'm particularly interested in Artificial Intelligence, Generative AI, intelligent automation, and next-generation software solutions.
+My interests include Artificial Intelligence, Generative AI, automation, and next-generation software development.
 
 - 💻 Full-Stack Web Development
 - ⚡ Frontend & Backend Engineering
-- 🤖 AI, Generative AI & LLMs
-- 🔗 API Development & Integration
+- 🤖 Artificial Intelligence & Generative AI
+- 🔗 REST API Development & Integration
 - 🗄️ Database Design & Management
-- 🌐 Exploring Emerging Technologies
-- 🤝 Open to collaboration and innovative projects
+- 🌐 Emerging Technologies & Innovation
+- 🤝 Open to collaboration and exciting projects
 
 ---
 
-## 🛠️ Tech Stack & Tools
+## 🛠️ Technologies & Tools
 
 ### Frontend Development
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=html,css,js,react,nextjs,bootstrap,tailwind](https://skillicons.dev/icons?i=html,css,js,react,nextjs,bootstrap,tailwind)" />
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs,bootstrap,tailwind" />
+</p>
 
 ### Backend Development
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=nodejs,express,php,laravel,python](https://skillicons.dev/icons?i=nodejs,express,php,laravel,python)" />
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,php,laravel,python" />
+</p>
 
 ### Databases
 
-\<p> \<img src="[https://skillicons.dev/icons?i=mysql,mongodb,postgresql](https://skillicons.dev/icons?i=mysql,mongodb,postgresql)" /> \</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=mysql,mongodb,postgres" />
+</p>
 
-### Development Tools & Platforms
+### Tools & Platforms
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=git,github,vscode,docker,postman,wordpress,figma](https://skillicons.dev/icons?i=git,github,vscode,docker,postman,wordpress,figma)" />
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,docker,postman,wordpress,figma" />
+</p>
 
 ### Emerging Technologies
 
 - Artificial Intelligence (AI)
 - Generative AI
 - Large Language Models (LLMs)
-- Machine Learning
+- Machine Learning (ML)
 - AI API Integration
 - AI-Powered Automation
 - Cloud Computing
 
 ---
 
-## 💡 What I Do
+## 💡 Areas of Expertise
 
-| Area            | Expertise                                 |
-| --------------- | ----------------------------------------- |
-| Web Development | Full-Stack Application Development        |
-| Frontend        | Responsive & Modern UI Development        |
-| Backend         | Server-Side Development & API Integration |
-| Database        | Database Architecture & Optimization      |
-| AI & Automation | Generative AI & Intelligent Workflows     |
-| E-commerce      | WordPress & Shopify Development           |
+| Domain | Skills |
+|---|---|
+| Frontend | React.js, Next.js, JavaScript |
+| Backend | Node.js, Express.js, PHP, Laravel, Python |
+| Database | MySQL, MongoDB, PostgreSQL |
+| APIs | REST APIs & Third-Party Integrations |
+| AI & Automation | Generative AI, LLMs, AI Integration |
+| CMS & E-commerce | WordPress, Shopify |
+| Tools | Git, GitHub, Docker, Postman |
 
 ---
 
 ## 📊 GitHub Statistics
 
-\<p align="center"> \<img height="170" src="[https://github-readme-stats.vercel.app/api?username=YOUR-USERNAME&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=YOUR-USERNAME\&show_icons=true\&theme=tokyonight\&hide_border=true)" /> \<img height="170" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR-USERNAME&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR-USERNAME\&layout=compact\&theme=tokyonight\&hide_border=true)" /> \</p>
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=ammyyou112&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ammyyou112&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
 
-\<p align="center"> \<img width="95%" src="[https://github-readme-streak-stats.herokuapp.com/?user=YOUR-USERNAME&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=YOUR-USERNAME\&theme=tokyonight\&hide_border=true)" /> \</p>
+<p align="center">
+  <img width="95%" src="https://streak-stats.demolab.com?user=ammyyou112&theme=tokyonight&hide_border=true" />
+</p>
 
 ---
 
 ## 🌱 Currently Exploring
 
-- Advanced AI & Generative AI
-- AI Agents and Automation
-- Modern JavaScript Frameworks
-- Scalable Backend Architectures
-- Cloud Technologies
-- Intelligent Software Solutions
+- Artificial Intelligence & Generative AI
+- AI Agents & Intelligent Automation
+- Modern Web Development Frameworks
+- Scalable Software Architecture
+- Cloud-Based Applications
+- Innovative Digital Solutions
 
 ---
 
 ## 🤝 Let's Connect
 
-I'm always interested in connecting with developers, collaborating on interesting projects, and exploring new opportunities.
+<p align="center">
+  <a href="https://github.com/ammyyou112">
+    <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github" />
+  </a>
+  <a href="https://linkedin.com/in/umair-aslam-862b55141/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
+  </a>
+</p>
 
-\<p align="center"> \<a href="[https://linkedin.com/in/umair-aslam-862b55141/](https://linkedin.com/in/umair-aslam-862b55141/)"> \<img src="[https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge\&logo=linkedin)" /> \</a> \<a href="[https://github.com/YOUR-USERNAME](https://github.com/YOUR-USERNAME)"> \<img src="[https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge\&logo=github)" /> \</a> \</p>
+<p align="center">
+  💬 Let's collaborate, innovate, and build something amazing!
+</p>
 
-\<p align="center">   \<i>"Building the future, one line of code at a time."\</i> \</p>
-
-\<p align="center">   ⭐ Thanks for visiting my profile! \</p>
+<p align="center">
+  ⭐ Thanks for visiting my profile!
+</p>
